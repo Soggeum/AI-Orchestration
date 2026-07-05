@@ -1,0 +1,20 @@
+@echo off
+chcp 65001 > nul
+cd /d "%~dp0"
+
+echo ==============================================
+echo  AI Orchestration Pipeline Start
+echo ==============================================
+
+python main.py
+
+if %ERRORLEVEL% NEQ 0 (
+    echo.
+    echo [Error] An error occurred while running the pipeline. Please check the log.
+    pause
+    exit /b %ERRORLEVEL%
+)
+
+echo.
+echo Pipeline processing is complete. Please check report.md.
+pause
