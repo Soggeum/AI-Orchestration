@@ -7,7 +7,7 @@ echo  AI Orchestration Pipeline Start
 echo ==============================================
 
 echo ▶ 필수 라이브러리 설치 및 업데이트 중...
-pip install --upgrade google-genai python-dotenv pandas markdown
+pip install --upgrade google-genai python-dotenv pandas markdown slack_sdk
 
 python main.py
 
